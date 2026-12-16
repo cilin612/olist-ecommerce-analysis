@@ -46,12 +46,11 @@ Olist 是巴西电商平台。本项目关注两个问题：
 - 数据许可：Olist 数据集为 CC BY-NC-SA 4.0；本项目代码建议采用 MIT。
 
 ## 7. 如何复现
-
+> 数据导入参考 tejassainids/olist-ecommerce-sql-python-analysis 的 notebooks/01_import_mysql.ipynb，将 Kaggle 下载的 CSV 导入 MySQL。
 ```bash
 pip install -r requirements.txt
 # 复制 .env.example 为 .env，填写 MySQL 连接信息
 streamlit run app.py
-数据导入参考 tejassainids/olist-ecommerce-sql-python-analysis 的 notebooks/01_import_mysql.ipynb，将 Kaggle 下载的 CSV 导入 MySQL。
 ```
 
 ## 8. 局限
