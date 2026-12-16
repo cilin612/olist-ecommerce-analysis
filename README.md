@@ -12,7 +12,7 @@ Olist 是巴西电商平台。本项目关注两个问题：
 ## 2. 数据
 
 - 来源：Kaggle Olist Brazilian E-Commerce Public Dataset（2016—2018，9 张表）
-- 订单量表：orders、order_items、customers、products、sellers、payments、reviews、translation
+- 订单量表：orders、order_items、customers、products、sellers、payments、reviews、translation、geolocation
 - 数据不随本仓库分发；请从 Kaggle 下载后导入 MySQL。
 
 ## 3. 指标口径
@@ -51,3 +51,4 @@ Olist 是巴西电商平台。本项目关注两个问题：
 pip install -r requirements.txt
 # 复制 .env.example 为 .env，填写 MySQL 连接信息
 streamlit run app.py
+数据导入参考 tejassainids/olist-ecommerce-sql-python-analysis 的 notebooks/01_import_mysql.ipynb，将 Kaggle 下载的 CSV 导入 MySQL。
