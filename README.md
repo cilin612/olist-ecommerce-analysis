@@ -52,3 +52,11 @@ pip install -r requirements.txt
 # 复制 .env.example 为 .env，填写 MySQL 连接信息
 streamlit run app.py
 数据导入参考 tejassainids/olist-ecommerce-sql-python-analysis 的 notebooks/01_import_mysql.ipynb，将 Kaggle 下载的 CSV 导入 MySQL。
+```
+
+## 8. 局限
+
+- 数据为 2016—2018 年历史数据，不能代表当前经营情况。
+- 观察数据只能说明相关关系，不能证明因果。
+- 没有营销成本、利润、库存数据。
+- 延迟定义依赖平台承诺的预计送达时间。
